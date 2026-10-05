@@ -1,0 +1,6 @@
+torch
+numpy
+shapely
+scipy
+torchvision
+effdet==0.4.1
