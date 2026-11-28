@@ -1,3 +1,10 @@
+<!-- PAI-SG-LINKS:BEGIN -->
+## Project Links
+
+- [Project Portal](https://statera-workshop.github.io/#repo-od_yolo3d_1-stage_efficientdet)
+- [Statera Workshop Portal](https://statera-workshop.github.io/)
+<!-- PAI-SG-LINKS:END -->
+
 # OD_YOLO3D_1-Stage_EfficientDet
 
 **EfficientDet - YOLO3D track - training and test evaluation**
